@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>yt-dlp Launcher</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="card">
+    <h1>yt-dlp Launcher</h1>
+
+    <form id="download-form">
+      <label for="url">URL</label>
+      <input id="url" name="url" type="url" required>
+
+      <div class="row">
+        <div>
+          <label for="artist">Artist</label>
+          <input id="artist" name="artist" type="text" required>
+        </div>
+        <div>
+          <label for="album">Album / Playlist</label>
+          <input id="album" name="album" type="text" required>
+        </div>
+      </div>
+
+      <label class="toggle" for="use-channel-artist">
+        <input id="use-channel-artist" name="useChannelArtist" type="checkbox" checked>
+        <span>Use channel as artist (YouTube)</span>
+      </label>
+
+      <label for="output-dir">Output folder</label>
+      <input id="output-dir" name="outputDir" type="text" value="~/Music" required>
+
+      <div class="row">
+        <div>
+          <label for="format">Format</label>
+          <input id="format" name="format" type="text" value="mp3" required>
+        </div>
+        <div>
+          <label for="quality">Quality</label>
+          <input id="quality" name="quality" type="text" value="0" required>
+        </div>
+      </div>
+
+      <button id="submit-btn" type="submit">Start download</button>
+    </form>
+
+    <p id="status" class="status">Loading current tab...</p>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

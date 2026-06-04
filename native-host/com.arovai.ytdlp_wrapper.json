@@ -1,0 +1,9 @@
+{
+  "name": "com.arovai.ytdlp_wrapper",
+  "description": "Native host bridge for yt-dlp wrapper",
+  "path": "/home/arovai/git/arovai/yt-dlp-firefox/native-host/host.py",
+  "type": "stdio",
+  "allowed_extensions": [
+    "yt-dlp-firefox@arovai.local"
+  ]
+}

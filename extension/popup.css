@@ -1,0 +1,112 @@
+:root {
+  --bg: #0d1b2a;
+  --panel: #1b263b;
+  --text: #f6f8fb;
+  --muted: #9db1cc;
+  --accent: #fca311;
+  --accent-hover: #ffb84d;
+  --border: #3a4b63;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 460px;
+  font-family: "IBM Plex Sans", "Noto Sans", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #22385a 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.card {
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  letter-spacing: 0.2px;
+}
+
+form {
+  display: grid;
+  gap: 8px;
+}
+
+label {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  font-size: 13px;
+  padding: 8px 10px;
+}
+
+input:focus {
+  outline: 2px solid rgba(252, 163, 17, 0.5);
+  border-color: var(--accent);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.toggle input {
+  width: auto;
+  margin: 0;
+}
+
+button {
+  margin-top: 4px;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: var(--accent);
+  color: #1d1200;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.status {
+  margin: 10px 0 0;
+  min-height: 20px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.status.ok {
+  color: #8be28b;
+}
+
+.status.error {
+  color: #ff8f8f;
+}

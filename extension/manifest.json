@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "yt-dlp Launcher",
+  "version": "0.1.0",
+  "description": "Launch the local yt-dlp wrapper for the current page.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "nativeMessaging"
+  ],
+  "browser_action": {
+    "default_title": "yt-dlp Launcher",
+    "default_popup": "popup.html"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "yt-dlp-firefox@arovai.local"
+    }
+  }
+}
